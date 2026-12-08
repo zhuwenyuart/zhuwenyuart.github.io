@@ -450,5 +450,37 @@
     "detail": [
       "/media/artworks/d8c55dc748ae2a977e455631.jpg"
     ]
+  },
+  {
+    "name": "童年背影",
+    "path": "/media/artworks/fb2ef5c7174cd73081cebc77.jpg",
+    "time": "2026",
+    "category": "背影",
+    "material": "布面油画",
+    "size": "60x50cm"
+  },
+  {
+    "name": "海海人生",
+    "path": "/media/artworks/8f92cafb48fa5311f901c096.jpg",
+    "time": "2026",
+    "category": "单幅创作",
+    "material": "布面油画",
+    "size": "80x100cm"
+  },
+  {
+    "name": "静谧的夜晚",
+    "path": "/media/artworks/2184b97d07ee177abf8fde73.jpg",
+    "time": "2026",
+    "category": "单幅创作",
+    "material": "布面油画",
+    "size": "80x100cm"
+  },
+  {
+    "name": "双生树",
+    "path": "/media/artworks/957d94a3fbaf341d024b1595.jpg",
+    "time": "2026",
+    "category": "单幅创作",
+    "material": "布面油画",
+    "size": "50x60cm"
   }
 ]
