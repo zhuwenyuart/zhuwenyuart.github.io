@@ -465,7 +465,10 @@
     "time": "2026",
     "category": "单幅创作",
     "material": "布面油画",
-    "size": "80x100cm"
+    "size": "80x100cm",
+    "detail": [
+      "/media/artworks/4b634fd4a273c94c636fb148.jpg"
+    ]
   },
   {
     "name": "静谧的夜晚",
@@ -481,7 +484,10 @@
     "time": "2026",
     "category": "单幅创作",
     "material": "布面油画",
-    "size": "50x60cm"
+    "size": "50x60cm",
+    "detail": [
+      "/media/artworks/769f5fd7734726d6213e4afb.jpg"
+    ]
   },
   {
     "name": "落日时分",
@@ -505,6 +511,99 @@
     "time": "2026",
     "category": "西湖",
     "material": "木板油画",
+    "size": "30x40cm"
+  },
+  {
+    "name": "记忆中一天下课的夜晚no.1",
+    "path": "/media/artworks/36afd61ec5ebf2a6535ac94b.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "布面油画",
+    "size": "2026",
+    "detail": [
+      "/media/artworks/bce66d46d4a839c5e9835e55.jpg"
+    ]
+  },
+  {
+    "name": "记忆中一天下课的黄昏no.2",
+    "path": "/media/artworks/44dfc0e943c09d9f9716efcb.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "布面油画、综合材料、清漆",
+    "size": "60x80cm"
+  },
+  {
+    "name": "记忆中一天下课的黄昏no.3",
+    "path": "/media/artworks/cb723dd523feaefd172205c6.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "纸本丙烯",
+    "size": "30x40cm",
+    "detail": [
+      "/media/artworks/8abf6b95ef8e5e50450bab97.jpg"
+    ]
+  },
+  {
+    "name": "独处的晚宴",
+    "path": "/media/artworks/0567ddf03e714796dcb3044c.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "综合材料",
+    "size": "18x24cm"
+  },
+  {
+    "name": "弹奏",
+    "path": "/media/artworks/f4cdbef36d395425e570fe25.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "综合材料",
+    "size": "40x50cm"
+  },
+  {
+    "name": "有片稻田的咖啡馆",
+    "path": "/media/artworks/621486afda2a6466bfa919f8.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "综合材料",
+    "size": "30x40cm"
+  },
+  {
+    "name": "我想睡个好觉",
+    "path": "/media/artworks/047d76dabd2c6d21e2a442f8.jpg",
+    "time": "2026",
+    "category": "室内",
+    "material": "综合材料、油画、清漆",
+    "size": "60x50cm",
+    "detail": [
+      "/media/artworks/32a3118fca00c20e50a98e74.jpg",
+      "/media/artworks/bc9ef6c9c9ae027279e6f2f2.jpg"
+    ]
+  },
+  {
+    "name": "破茧成蝶",
+    "path": "/media/artworks/280d90130d427b206dd39082.png",
+    "time": "2026",
+    "category": "背影",
+    "material": "布面油画",
+    "size": "30x40cm",
+    "detail": [
+      "/media/artworks/9c14347d7c36e4048f06ec67.jpg"
+    ]
+  },
+  {
+    "name": "永恒",
+    "path": "/media/artworks/e28e933efaa80399f603d84b.png",
+    "time": "2026",
+    "category": "背影",
+    "material": "布面油画、沙砾",
+    "size": "30x40cm"
+  },
+  {
+    "name": "烛火",
+    "path": "/media/artworks/cabbd899d165c714474cfc9a.png",
+    "time": "2026",
+    "category": "背影",
+    "material": "布面油画",
     "size": "30x40cm"
   }
 ]
