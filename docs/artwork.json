@@ -482,5 +482,29 @@
     "category": "单幅创作",
     "material": "布面油画",
     "size": "50x60cm"
+  },
+  {
+    "name": "落日时分",
+    "path": "/media/artworks/eca2ea2b97c418a4b0a35cc9.jpg",
+    "time": "2026",
+    "category": "单幅创作",
+    "material": "布面油画",
+    "size": "30x40cm"
+  },
+  {
+    "name": "西湖泛舟no.2",
+    "path": "/media/artworks/ad1229f3bfafceb33db67622.jpg",
+    "time": "2026",
+    "category": "西湖",
+    "material": "布面油画",
+    "size": "30x40cm"
+  },
+  {
+    "name": "西湖泛舟no.3",
+    "path": "/media/artworks/64b21dabc8626ed840249bd9.jpg",
+    "time": "2026",
+    "category": "西湖",
+    "material": "木板油画",
+    "size": "30x40cm"
   }
 ]
